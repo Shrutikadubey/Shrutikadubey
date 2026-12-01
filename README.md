@@ -19,7 +19,7 @@ Computer Science Graduate | C++ | DSA | AI/ML | Software Development
 
 🎓 Computer Science graduate with a strong interest in software development and problem solving.
 
-💻 Currently strengthening my skills in **C++, Java, DSA and software development**.
+💻 Currently strengthening my skills in **C++, Java, DSA and software  development**.
 
 🤖 Interested in **Artificial Intelligence, Machine Learning and practical software projects**.
 
