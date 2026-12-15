@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shrutika Dubey</h1>
 
 <h3 align="center">
-Computer Science Graduate | C++ | DSA | AI/ML | Software Development
+Computer Science Graduate | C++ | DSA | AI/ML |Java| Software Development
 </h3>
 
 <p align="center">
