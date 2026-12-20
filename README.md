@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Shrutika Dubey - Developer Profile Banner" />
+  <img src="banner.jpg" width="100%" alt="Shrutika Dubey - Developer Profile Banner" />
 </p>
 
 <p align="center">
