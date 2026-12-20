@@ -1,16 +1,9 @@
 <p align="center">
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+  <img src="./assets/banner.png" width="100%" alt="Shrutika Dubey - Developer Profile Banner" />
 </p>
 
 <p align="center">
-  <a href="https://github.com">
-    <img src="https://komarev.com" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="GitHub Followers"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7A3E5C&center=true&vCenter=true&width=700&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day" alt="Typing SVG" />
 </p>
 Computer Science Graduate | C++ | DSA | AI/ML | Java | Software Development
 </h3>
