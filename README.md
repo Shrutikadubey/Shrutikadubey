@@ -1,278 +1,148 @@
-<h1 align="center">Hi 👋, I'm Shrutika Dubey</h1>
+&#x20;\<!-- ================= PROFILE BANNER ================= -->
 
-<h3 align="center">
-Computer Science Graduate | C++ | DSA | AI/ML | Java | Software Development
-</h3>
+\<p align="center">   \<img src="./assets/banner.png" width="100%" alt="Shrutika Dubey - Developer Profile Banner" /> \</p>
 
-<p align="center">
-  <a href="https://github.com/Shrutikadubey">
-    <img src="https://komarev.com/ghpvc/?username=shrutikadubey&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/Shrutikadubey?tab=followers">
-    <img src="https://img.shields.io/github/followers/Shrutikadubey?label=Followers&style=flat" alt="GitHub Followers"/>
-  </a>
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7A3E5C&center=true&vCenter=true&width=700&lines=Java+Developer+in+Progress;Strengthening+DSA+and+Problem+Solving;Exploring+Full+Stack+Development;Learning+by+Building+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=7A3E5C\&center=true\&vCenter=true\&width=700\&lines=Java+Developer+in+Progress;Strengthening+DSA+and+Problem+Solving;Exploring+Full+Stack+Development;Learning+by+Building+Projects)" alt="Typing SVG" /> \</p>
 
 ---
 
-## 👩‍💻 About Me
+## 🌱 About Me
 
-🎓 Computer Science graduate with a strong interest in software development and problem solving.
-
-💻 Currently strengthening my skills in **C++, Java, DSA and software  development**.
-
-🤖 Interested in **Artificial Intelligence, Machine Learning and practical software projects**.
-
-🚀 I enjoy learning by building projects and improving my technical skills.
-
-🎥 I also create content around **technology, learning and personal growth**.
+- 🎓 Computer Science graduate with a B.Tech degree.
+- 💻 Currently strengthening my skills in **Java, OOPs and Data Structures & Algorithms**.
+- ☕ Exploring **Java Backend Development** and enterprise technologies.
+- 🌐 Learning Full Stack Development and building practical applications.
+- 🤖 Previously worked on AI/ML and NLP-based projects.
+- 🚀 Passionate about learning, problem-solving and continuous improvement.
 
 ---
 
+## 🖥️ Tech Stack
 
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-<p align="left">
-<a href="https://isocpp.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/>
-</a>
-
-<a href="https://www.cprogramming.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/>
-</a>
-
-<a href="https://www.python.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-</a>
-
-<a href="https://www.java.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-</a>
-</p>
-
-### 🌐 Web Development
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-</a>
-
-<a href="https://react.dev/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React"/>
-</a>
-
-<a href="https://nextjs.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="45" height="45" alt="Next.js"/>
-</a>
-</p>
-
-### 🗄️ Databases
-
-<p align="left">
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
-</a>
-
-<a href="https://www.mongodb.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB"/>
-</a>
-</p>
-
-### 🤖 AI / Data Science
-
-<p align="left">
-<a href="https://pandas.pydata.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
-</a>
-
-<a href="https://numpy.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
-</a>
-
-<a href="https://matplotlib.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="45" height="45" alt="Matplotlib"/>
-</a>
-</p>
-
-### 🔧 Tools
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
-</a>
-
-<a href="https://code.visualstudio.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
-</a>
-</p>
+| Category                  | Technologies |
+| ------------------------- | ------------ |
+| **Programming Languages** |              |
+| **Frontend Development**  |              |
+| **Backend Development**   |              |
+| **Databases**             |              |
+| **AI / Data Science**     |              |
+| **Tools & Platforms**     |              |
 
 ---
 
-# 🚀 Featured Projects
+## 📂 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+### 🚗 Car Management System
+
+A web-based application developed to manage car records and simplify car management operations.
+
+**Key Features:**
+
+- User Registration and Login
+- Add New Car
+- View Available Cars
+- Manage Car Records
+- Database Integration
+
+**Technologies Used:**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,mysql,html,css,js](https://skillicons.dev/icons?i=java,mysql,html,css,js)" alt="Java, MySQL, HTML, CSS and JavaScript" /> \</p>
+
+\<p>   \<a href="YOUR_CAR_PROJECT_REPOSITORY_LINK">     \<img src="[https://img.shields.io/badge/View_Project-7A3E5C?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-7A3E5C?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Car Management Project" />   \</a> \</p>
+
+---
 
 ### 🤖 AI vs Human Text Classification
 
-A Natural Language Processing project focused on classifying text as AI-generated or human-written.
+An NLP-based project focused on identifying whether a given text is AI-generated or human-written.
 
-**Tech:** Python • NLP • Transformers • DistilBERT
+**Technologies:** Python · NLP · Transformers · DistilBERT · TensorFlow
 
-<a href="YOUR_AI_PROJECT_REPOSITORY_LINK">
-View Project →
-</a>
+\<a href="YOUR_AI_PROJECT_REPOSITORY_LINK">   \<img src="[https://img.shields.io/badge/View_Project-8A9A5B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-8A9A5B?style=for-the-badge\&logo=github\&logoColor=white)" alt="View AI Project" /> \</a>
 
-</td>
-
-<td width="50%">
+---
 
 ### 🍔 Food Delivery ChatBot
 
 A chatbot integrated with a food delivery website for menu browsing and order placement.
 
-**Tech:** Dialogflow • HTML • CSS • JavaScript • NLP • SQL
+**Technologies:** Dialogflow · HTML · CSS · JavaScript · NLP
 
-<a href="YOUR_CHATBOT_REPOSITORY_LINK">
-View Project →
-</a>
+\<a href="YOUR_CHATBOT_REPOSITORY_LINK">   \<img src="[https://img.shields.io/badge/View_Project-7A3E5C?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-7A3E5C?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Chatbot Project" /> \</a>
 
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🏨 Hotel Management System
-
-A C++ based management system for handling hotel operations.
-
-**Features:** Room Booking • Guest Management • Billing • Reports
-
-<a href="YOUR_HOTEL_REPOSITORY_LINK">
-View Project →
-</a>
-
-</td>
-
-<td width="50%">
+---
 
 ### 🛣️ Road Lane Line Detection
 
-A computer vision project focused on detecting road lane lines from images/video.
+A computer vision project focused on detecting road lane lines from images and videos.
 
-**Tech:** Python • OpenCV
+**Technologies:** Python · OpenCV · YOLO · Streamlit
 
-<a href="YOUR_LANE_DETECTION_REPOSITORY_LINK">
-View Project →
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🧩 Sudoku Solver
-
-A Python-based Sudoku solver using algorithmic problem solving.
-
-**Tech:** Python
-
-<a href="YOUR_SUDOKU_REPOSITORY_LINK">
-View Project →
-</a>
-
-</td>
-
-<td width="50%">
-
-### 🌐 Portfolio Website
-
-A responsive personal portfolio website showcasing my projects, skills and experience.
-
-**Tech:** HTML • CSS • JavaScript • Bootstrap
-
-<a href="YOUR_PORTFOLIO_REPOSITORY_LINK">
-View Project →
-</a>
-
-</td>
-</tr>
-</table>
+\<a href="YOUR_LANE_DETECTION_REPOSITORY_LINK">   \<img src="[https://img.shields.io/badge/View_Project-8A9A5B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-8A9A5B?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Lane Detection Project" /> \</a>
 
 ---
 
-## 🔭 What I'm Currently Working On
+### 🏨 Hotel Management System
 
-- 💻 Improving **C++ and Data Structures & Algorithms**
-- ☕ Learning **Java and Collection Framework**
-- 🤖 Exploring **AI/ML and NLP**
-- 🚀 Building projects to improve my software development skills
-- 🎥 Creating educational and self-growth content
+A C++ based application for managing hotel operations.
 
----
+**Features:** Room Booking · Guest Management · Billing
 
-
-# 💻 Coding Profiles
-
-<p align="center">
-
-<a href="https://leetcode.com/shrutikaips1/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/shrutika/" target="_blank">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
-</a>
-
-</p>
+\<a href="YOUR_HOTEL_REPOSITORY_LINK">   \<img src="[https://img.shields.io/badge/View_Project-7A3E5C?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-7A3E5C?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Hotel Management Project" /> \</a>
 
 ---
 
-# 🤝 Connect With Me
+## 📖 Currently Learning
 
-<p align="center">
-
-<a href="https://linkedin.com/in/shrutikadubey" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:shrutikaips1@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://www.youtube.com/@ShrutikaDubey" target="_blank">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<a href="https://github.com/Shrutikadubey" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-</p>
+- ☕ Core Java and Object-Oriented Programming
+- 🧠 Data Structures & Algorithms using Java
+- 📚 Java Collections Framework
+- 🗄️ SQL, JDBC and Database Management
+- ⚙️ Servlets, JSP and Hibernate
+- 🏗️ Backend Development and Software Engineering
 
 ---
 
-<p align="center">
-  <i>Learning • Building • Improving</i>
-</p>
+## 📊 GitHub Analytics
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Shrutikadubey&show_icons=true&theme=default&hide_border=true&title_color=7A3E5C&icon_color=8A9A5B&text_color=444444&bg_color=00000000](https://github-readme-stats.vercel.app/api?username=Shrutikadubey\&show_icons=true\&theme=default\&hide_border=true\&title_color=7A3E5C\&icon_color=8A9A5B\&text_color=444444\&bg_color=00000000)" alt="Shrutika's GitHub Stats" />
+
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shrutikadubey&layout=compact&langs_count=8&hide_border=true&title_color=7A3E5C&text_color=444444&bg_color=00000000](https://github-readme-stats.vercel.app/api/top-langs/?username=Shrutikadubey\&layout=compact\&langs_count=8\&hide_border=true\&title_color=7A3E5C\&text_color=444444\&bg_color=00000000)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<b>Technologies I've worked with:\</b>\<br/>   Java · C++ · Python · JavaScript · HTML · CSS · MySQL · MongoDB · TensorFlow \</p>
+
+---
+
+## 💡 A Little More About Me
+
+- 💡 I believe in learning by building.
+- 🎯 Working towards becoming a skilled Java Developer.
+- 📚 Enjoy exploring new technologies and improving my problem-solving skills.
+- 🎥 Creating content around technology, learning and personal growth.
+- 🌱 Believe in consistent progress over perfection.
+
+---
+
+## 💻 Coding Profiles
+
+\<p align="center">   \<a href="[https://leetcode.com/shrutikaips1/](https://leetcode.com/shrutikaips1/)">     \<img src="[https://img.shields.io/badge/LeetCode-7A3E5C?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-7A3E5C?style=for-the-badge\&logo=leetcode\&logoColor=white)" alt="LeetCode" />   \</a>   \&nbsp;   \<a href="[https://www.geeksforgeeks.org/user/shrutika/](https://www.geeksforgeeks.org/user/shrutika/)">     \<img src="[https://img.shields.io/badge/GeeksforGeeks-8A9A5B?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-8A9A5B?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" alt="GeeksforGeeks" />   \</a> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/Shrutikadubey](https://github.com/Shrutikadubey)">     \<img src="[https://img.shields.io/badge/GitHub-7A3E5C?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-7A3E5C?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \&nbsp;   \<a href="[https://linkedin.com/in/shrutikadubey](https://linkedin.com/in/shrutikadubey)">     \<img src="[https://img.shields.io/badge/LinkedIn-8A9A5B?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-8A9A5B?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \&nbsp;   \<a href="mailto\:shrutikaips1\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-7A3E5C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-7A3E5C?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \&nbsp;   \<a href="[https://www.youtube.com/@ShrutikaDubey](https://www.youtube.com/@ShrutikaDubey)">     \<img src="[https://img.shields.io/badge/YouTube-8A9A5B?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-8A9A5B?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Learn. Build. Improve. Repeat. 🌱\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Shrutikadubey&label=Profile%20Views&color=8A9A5B&style=flat](https://komarev.com/ghpvc/?username=Shrutikadubey\&label=Profile%20Views\&color=8A9A5B\&style=flat)" alt="Profile Views" />
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
