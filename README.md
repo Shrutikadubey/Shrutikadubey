@@ -5,6 +5,98 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7A3E5C&center=true&vCenter=true&width=700&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day" alt="Typing SVG" />
 </p>
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://w3.org">
+  <style>
+    .bg { fill: url(#nightGrad); }
+    .star { fill: #FFF3B0; animation: twinkle 2.8s infinite ease-in-out; }
+    .star-delay1 { animation-delay: 0.9s; }
+    .star-delay2 { animation-delay: 1.8s; }
+    .title {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 46px;
+      font-weight: 700;
+      fill: #FFF8E7;
+      animation: glow 3s infinite alternate ease-in-out;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 20px;
+      fill: #E2E8F0;
+      opacity: 0.9;
+    }
+    .tagline {
+      font-family: 'Georgia', serif;
+      font-style: italic;
+      font-size: 18px;
+      fill: #FDE68A;
+    }
+    .badge-text {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      fill: #FFFFFF;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes glow {
+      from { filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.35)); }
+      to { filter: drop-shadow(0 0 14px rgba(251, 191, 36, 0.75)); }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="nightGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#3B234A"/>
+    </linearGradient>
+    <linearGradient id="stringLight" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect class="bg" width="1200" height="320" rx="18"/>
+
+  <!-- Cozy Fairy Light Curve -->
+  <path d="M 0 35 Q 300 95 600 45 T 1200 35" stroke="url(#stringLight)" stroke-width="2" fill="none"/>
+  <circle class="star" cx="150" cy="58" r="5"/>
+  <circle class="star star-delay1" cx="320" cy="65" r="5"/>
+  <circle class="star star-delay2" cx="510" cy="52" r="5"/>
+  <circle class="star" cx="720" cy="34" r="5"/>
+  <circle class="star star-delay1" cx="920" cy="24" r="5"/>
+  <circle class="star star-delay2" cx="1080" cy="30" r="5"/>
+
+  <!-- Twinkling Background Stars -->
+  <circle class="star star-delay1" cx="95" cy="140" r="2.5"/>
+  <circle class="star star-delay2" cx="210" cy="240" r="2"/>
+  <circle class="star" cx="990" cy="120" r="3"/>
+  <circle class="star star-delay1" cx="1110" cy="220" r="2.5"/>
+  <circle class="star star-delay2" cx="1040" cy="270" r="2"/>
+
+  <!-- Text Content -->
+  <text x="600" y="92" text-anchor="middle" class="subtitle">Hey there! I'm</text>
+  <text x="600" y="146" text-anchor="middle" class="title">✨ Shrutika Dubey ✨</text>
+
+  <!-- Pill Badges -->
+  <rect x="275" y="172" width="235" height="34" rx="17" fill="#6D2842"/>
+  <text x="392.5" y="194" text-anchor="middle" class="badge-text">ASPIRING SOFTWARE ENGINEER</text>
+
+  <rect x="525" y="172" width="160" height="34" rx="17" fill="#656D28"/>
+  <text x="605" y="194" text-anchor="middle" class="badge-text">JAVA DEVELOPER</text>
+
+  <rect x="700" y="172" width="175" height="34" rx="17" fill="#6D2842"/>
+  <text x="787.5" y="194" text-anchor="middle" class="badge-text">TECH ENTHUSIAST</text>
+
+  <!-- Tagline -->
+  <text x="600" y="250" text-anchor="middle" class="tagline">Curious mind, creative coder, and lifelong learner. ✦</text>
+</svg>
+
 Computer Science Graduate | C++ | DSA | AI/ML | Java | Software Development
 </h3>
 
