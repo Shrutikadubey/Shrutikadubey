@@ -1,6 +1,25 @@
-<h1 align="center">Hi 👋, I'm Shrutika Dubey</h1>
+<!-- Animated Hero Banner -->
+<p align="center">
+  <img src="./assets/banner.gif" alt="Shrutika Dubey Banner" width="100%" />
+</p>
 
-<h3 align="center">
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Your Existing Profile Views & Followers Badges -->
+<p align="center">
+  <a href="https://github.com/Shrutikadubey">
+    <img src="https://komarev.com/ghpvc/?username=shrutikadubey&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/Shrutikadubey?tab=followers">
+    <img src="https://img.shields.io/github/followers/Shrutikadubey?label=Followers&style=flat" alt="GitHub Followers"/>
+  </a>
+</p>
+
 Computer Science Graduate | C++ | DSA | AI/ML | Java | Software Development
 </h3>
 
